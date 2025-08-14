@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://<твой_логин_github>.github.io/<имя_репозитория>/",
+  "homepage": "https://AlexRax277.github.io/2d_welding_roller/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
