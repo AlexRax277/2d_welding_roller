@@ -1,0 +1,30 @@
+umoss_test/
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── public
+│   └── vite.svg
+├── README.md
+├── src
+│   ├── App.css
+│   ├── App.tsx
+│   ├── assets
+│   │   └── react.svg
+│   ├── components
+│   │   ├── Controls.tsx        # UI: слайдеры, переключатели (i, режимы, T)
+│   │   ├── Iso3D.tsx           # 3D-изометрия
+│   │   ├── Section2D.tsx       # 2D-сечение (OYZ проекция)
+│   │   └── ThermoChart.tsx     # График термоцикла
+│   ├── index.css
+│   ├── lib                     # Утилиты и логика
+│   │   ├── dataGenerator.ts    # Генерация Mar/Tem данных
+│   │   ├── smoothing.ts        # Функции сглаживания (балансовое, линейное)
+│   │   └── types.ts
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── structure.txt               # Структура проекта
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
